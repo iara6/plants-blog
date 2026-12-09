@@ -10,7 +10,7 @@ image: {
   src: "/images/komnatnye-rasteniya/aloe-vera-potted.webp",
   alt: "Алоэ вера",
 }
-description: description  
+description: Алоэ вера — неприхотливый суккулент, который легко узнать по мясистым листьям с зубчиками по краям. При благоприятных условиях он может порадовать еще и необычным цветением. Разберемся, как за ним ухаживать.
 draft: false
 category: {
   name: "Комнатные растения",
