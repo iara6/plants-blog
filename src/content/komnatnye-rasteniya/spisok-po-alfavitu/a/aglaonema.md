@@ -1,16 +1,16 @@
 ---
 title: "Аглаонема: все об уходе"
 plant: Аглаонема
-date: 2025-12-06
+date: 2026-12-15
 author: {
   name: "Дмитрий Ковалев",
   slug: "dmitrij-kovalev"
 }
 image: {
-  src: "/images/komnatnye-rasteniya/adenium-potted.webp",
-  alt: "A picture of something",
+  src: "/images/komnatnye-rasteniya/aglaonema.webp",
+  alt: "Аглаонема",
 }
-description: Равным образом, социально-экономическое развитие обеспечивает актуальность. Как уже неоднократно упомянуто, реплицированные с зарубежных источников.
+description: description
 draft: false
 category: {
   name: "Комнатные растения",
@@ -18,40 +18,60 @@ category: {
 }
 ---
 
-<div class="article-navigation">
-<h3>Содержание статьи:</h3>
+<div class="plant-info-img">
 
-- [Have you ever seen the rain?](#have-you-ever-seen-the-rain)
-- [Section 2](#just-a-nice-title)
-- [Section 3](#title-3)
+![Уход за аглаонемой](/images/komnatnye-rasteniya/aspidistra-elatior-info.webp)
+
 </div>
 
-![Уход за аглаонемой](/images/komnatnye-rasteniya/aglaonema-info.png)
+<div class="plant-info-img-mobile">
 
-## Have you ever seen fire?
-Ipsum adipisicing exercitation dolor pariatur labore qui. Culpa cupidatat ea elit eiusmod tempor ea qui dolor Lorem laborum adipisicing.
-Ad ea laboris qui cupidatat deserunt culpa. Nulla ex velit adipisicing proident fugiat deserunt sunt eu adipisicing sint incididunt quis qui. Nulla fugiat labore duis ullamco reprehenderit excepteur laboris tempor ullamco aliquip laborum aliqua. Est tempor nisi magna ut elit pariatur commodo.
+![Аглаонема](/images/komnatnye-rasteniya/aspidistra-elatior-info1.webp)
+![Уход за аглаонемой](/images/komnatnye-rasteniya/aspidistra-elatior-info2.webp)
 
-![Аглаонема в горшке](/images/komnatnye-rasteniya/adenium-potted.webp)
+</div>
 
-## Just a nice title
-Lorem ipsum, dolor sit amet consectetur adipisicing elit. Reprehenderit tenetur natus, officiis eos eius quaerat? Beatae, deserunt! Ipsa modi nemo nihil facere enim ullam quidem!Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam placeat obcaecati dolore soluta praesentium rerum numquam, vitae nisi voluptatibus provident itaque dolores quod optio delectus tenetur officiis culpa nam deleniti.
+<div class="article-navigation">
+<h3>СОДЕРЖАНИЕ СТАТЬИ:</h3>
 
-1. First item
-2. Second item
-3. Third item
-4. Fourth item
+- [Популярные сорта](#популярные-сорта)
+- [Температура](#температура)
+- [Освещение](#освещение)
+- [Полив и влажность](#полив-и-влажность)
+- [Грунт](#грунт)
+- [Удобрения и подкормки](#удобрения-и-подкормки)
+- [Цветение](#цветение)
+- [Размножение](#размножение)
+- [Обрезка](#обрезка)
+- [Пересадка](#пересадка)
+- [Токсичность](#токсичность)
+- [Болезни](#болезни)
+- [Вредители](#вредители)
+</div>
 
-![Аглаонема](/images/komnatnye-rasteniya/adenium.webp)
+## Популярные сорта
 
-## Title 3
+## Температура
 
-Lorem ipsum dolor sit amet consectetur adipisicing elit. Error, ea enim fuga dolorum officia adipisci quasi similique illum quibusdam doloribus facilis alias eligendi nobis libero nemo minima eveniet voluptatum? Obcaecati quae magnam quam magni perferendis quasi necessitatibus repudiandae corporis quidem omnis labore odit tenetur, ex inventore voluptatibus eligendi, mollitia possimus.
+## Освещение
 
-Ipsum adipisicing exercitation dolor pariatur labore qui. Culpa cupidatat ea elit eiusmod tempor ea qui dolor Lorem laborum adipisicing.
-Ad ea laboris qui cupidatat deserunt culpa. Nulla ex velit adipisicing proident fugiat deserunt sunt eu adipisicing sint incididunt quis qui. Nulla fugiat labore duis ullamco reprehenderit excepteur laboris tempor ullamco aliquip laborum aliqua. Est tempor nisi magna ut elit pariatur commodo.
-Ipsum adipisicing exercitation dolor pariatur labore qui. Culpa cupidatat ea elit eiusmod tempor ea qui dolor Lorem laborum adipisicing.
+## Полив и влажность
 
-![Аглаонема вблизи](/images/komnatnye-rasteniya/adenium-close-up.webp)
+## Грунт
 
-Ad ea laboris qui cupidatat deserunt culpa. Nulla ex velit adipisicing proident fugiat deserunt sunt eu adipisicing sint incididunt quis qui. Nulla fugiat labore duis ullamco reprehenderit excepteur laboris tempor ullamco aliquip laborum aliqua. Est tempor nisi magna ut elit pariatur commodo.
+## Удобрения и подкормки
+
+## Цветение
+
+## Размножение
+
+## Обрезка
+
+## Пересадка
+
+## Токсичность
+
+## Болезни
+
+## Вредители
+
