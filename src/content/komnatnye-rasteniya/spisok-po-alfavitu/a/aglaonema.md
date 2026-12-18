@@ -57,7 +57,18 @@ category: {
 
 
 ## Популярные сорта
+
+https://flickr.com/photos/81918877@N00/8306743891/
+
+
+
 <!--  -->
+
+![Аглаонема Сьюзи](/images/komnatnye-rasteniya/aglaonema-suzy.webp)
+
+<div class="photo-credit">
+Аглаонема Сьюзи. Фото: <a href="https://flickr.com/photos/81918877@N00/24753129632/">Stefano</a> — <a class="license" href="https://creativecommons.org/licenses/by-nc-sa/2.0/">CC BY-NC-SA 2.0</a>
+</div>
 
 ## Температура
 
@@ -95,7 +106,19 @@ category: {
 
 Как и у других представителей семейства Ароидные, соцветие аглаонемы состоит из початка и покрывала. Початок обычно имеет бледно-кремовую или зеленоватую окраску, а окружающее его покрывало напоминает небольшой лист.
 
+![Цветок аглаонемы](/images/komnatnye-rasteniya/aglaonema-flower.webp)
+
+<div class="photo-credit">
+Фото: <a href="https://flickr.com/photos/twita/54650058669/">TWITA2005</a> — <a class="license" href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a>
+</div>
+
 После опыления могут образоваться небольшие мясистые ягоды. По мере созревания они часто приобретают красный или оранжевый цвет. Внутри находятся семена, однако ягоды нельзя употреблять в пищу: аглаонема содержит кристаллы оксалата кальция и ядовита при попадании в организм.
+
+![Ягоды аглаонемы](/images/komnatnye-rasteniya/aglaonema-berries.webp)
+
+<div class="photo-credit">
+Фото: <a href="https://flickr.com/photos/berniedup/22831617089/">Bernard DUPONT</a> — <a class="license" href="https://creativecommons.org/licenses/by-sa/2.0/deed.en">CC BY SA 2.0</a>
+</div>
 
 ## Размножение
 
