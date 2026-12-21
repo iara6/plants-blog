@@ -20,14 +20,14 @@ category: {
 
 <div class="plant-info-img">
 
-![Уход за аглаонемой](/images/komnatnye-rasteniya/aspidistra-elatior-info.webp)
+![Уход за аглаонемой](/images/komnatnye-rasteniya/aglaonema-info.webp)
 
 </div>
 
 <div class="plant-info-img-mobile">
 
-![Аглаонема](/images/komnatnye-rasteniya/aspidistra-elatior-info1.webp)
-![Уход за аглаонемой](/images/komnatnye-rasteniya/aspidistra-elatior-info2.webp)
+![Аглаонема](/images/komnatnye-rasteniya/aglaonema-info1.webp)
+![Уход за аглаонемой](/images/komnatnye-rasteniya/aglaonema-info2.webp)
 
 </div>
 
@@ -61,6 +61,32 @@ category: {
 https://flickr.com/photos/81918877@N00/8306743891/
 
 
+![Аглаонема Леди Валентайн](/images/komnatnye-rasteniya/aglaonema-lady-valentine.webp)
+
+<div class="photo-credit">
+Аглаонема Леди Валентайн
+</div>
+
+<!--  -->
+
+![Аглаонема Амазон Сильвер и Кутласс](/images/komnatnye-rasteniya/aglaonema-amazon-silver-and-cutlass.webp) 
+
+<div class="photo-credit">
+Аглаонема Амазон Сильвер и Кутласс
+</div>
+
+![Аглаонема Чайна Ред и Даймонд Бэй](/images/komnatnye-rasteniya/aglaonema-china-red-and-diamond-bay.webp) 
+
+<div class="photo-credit">
+Аглаонема Чайна Ред и Даймонд Бэй
+</div>
+
+![alt text](/images/komnatnye-rasteniya/aglaonema-fireworks-and-first-diamond.webp) 
+![alt text](/images/komnatnye-rasteniya/aglaonema-lucky-red-and-red-beauty.webp) ![alt text](/images/komnatnye-rasteniya/aglaonema-red-stardust-and-zebra-feathers.webp) 
+![alt text](/images/komnatnye-rasteniya/aglaonema-siam-aurora-and-white-kiwi.webp) 
+![alt text](/images/komnatnye-rasteniya/aglaonema-silverado-and-red-valentine.webp) 
+![alt text](/images/komnatnye-rasteniya/aglaonema-silver-bay.webp) 
+![alt text](/images/komnatnye-rasteniya/aglaonema-stripes-and-silver-moon.webp)
 
 <!--  -->
 
