@@ -58,8 +58,11 @@ category: {
 
 ## Популярные сорта
 
+Аглаонемы отличаются большим разнообразием сортов с необычной окраской и рисунком листьев. Одни привлекают яркими красными и розовыми оттенками, другие — серебристыми узорами, кремовыми пятнами или контрастными зелёными полосами.
+
 https://flickr.com/photos/81918877@N00/8306743891/
 
+<span class="article-bold-text">Леди Валентайн (<i>Lady Valentine</i>)</span> - яркий сорт с розовыми листьями, украшенными зелеными пятнами и узорами.
 
 ![Аглаонема Леди Валентайн](/images/komnatnye-rasteniya/aglaonema-lady-valentine.webp)
 
@@ -67,28 +70,95 @@ https://flickr.com/photos/81918877@N00/8306743891/
 Аглаонема Леди Валентайн
 </div>
 
-<!--  -->
+<span class="article-bold-text">Амазон Сильвер (<i>Amazon Silver</i>)</span> отличается удлинёнными овальными листьями серебристо-зелёного оттенка с выразительными тёмно-зелёными прожилками. Сорт растёт довольно компактно, поэтому хорошо подходит даже для небольших помещений.
 
-![Аглаонема Амазон Сильвер и Кутласс](/images/komnatnye-rasteniya/aglaonema-amazon-silver-and-cutlass.webp) 
+<span class="article-bold-text">Кутласс (<i>Cutlass</i>)</span> легко узнать по длинным узким листьям копьевидной формы. Их кремово-зелёная окраска сочетается с тёмно-зелёной центральной частью и такой же каймой. 
+
+![Аглаонема Амазон Сильвер и Кутласс](/images/komnatnye-rasteniya/aglaonema-amazon-silver-and-cutlass.webp)
 
 <div class="photo-credit">
 Аглаонема Амазон Сильвер и Кутласс
 </div>
 
-![Аглаонема Чайна Ред и Даймонд Бэй](/images/komnatnye-rasteniya/aglaonema-china-red-and-diamond-bay.webp) 
+<span class="article-bold-text">Чайна Ред (<i>China Red</i>)</span> — яркий сорт с преобладанием красных и розовых оттенков в окраске листьев. Их дополняют зелёные края и контрастные пятна.
+
+<span class="article-bold-text">Даймонд Бэй (<i>Diamond Bay</i>)</span> отличается длинными листьями копьевидной формы с широкой серебристо-серой полосой по центру и тёмно-зелёными краями.
+
+![Аглаонема Чайна Ред и Даймонд Бэй](/images/komnatnye-rasteniya/aglaonema-china-red-and-diamond-bay.webp)
 
 <div class="photo-credit">
 Аглаонема Чайна Ред и Даймонд Бэй
 </div>
 
-![alt text](/images/komnatnye-rasteniya/aglaonema-fireworks-and-first-diamond.webp) 
-![alt text](/images/komnatnye-rasteniya/aglaonema-lucky-red-and-red-beauty.webp) ![alt text](/images/komnatnye-rasteniya/aglaonema-red-stardust-and-zebra-feathers.webp) 
-![alt text](/images/komnatnye-rasteniya/aglaonema-siam-aurora-and-white-kiwi.webp) 
-![alt text](/images/komnatnye-rasteniya/aglaonema-silverado-and-red-valentine.webp) 
-![alt text](/images/komnatnye-rasteniya/aglaonema-silver-bay.webp) 
-![alt text](/images/komnatnye-rasteniya/aglaonema-stripes-and-silver-moon.webp)
+<span class="article-bold-text">Файерворкс (<i>Fireworks</i>)</span> — сорт с зелёными листьями, украшенными розовыми и красными пятнами или полосами. Яркие вкрапления придают растению необычный вид, причём их расположение и насыщенность могут различаться от листа к листу.
 
-<!--  -->
+<span class="article-bold-text">Ферст Даймонд (<i>First Diamond</i>)</span> — светлолистный сорт с кремово-белой или бледно-зелёной окраской и контрастными зелёными узорами.
+
+![Аглаонема Файерворкс и Ферст Даймонд](/images/komnatnye-rasteniya/aglaonema-fireworks-and-first-diamond.webp)
+
+<div class="photo-credit">
+Аглаонема Файерворкс и Ферст Даймонд
+</div>
+
+<span class="article-bold-text">Лаки Ред (<i>Lucky Red</i>)</span> интересен тем, что его листья меняют окраску по мере созревания. Молодые листья появляются бледно-розовыми, затем становятся ярче и постепенно приобретают насыщенный красный оттенок.
+
+<span class="article-bold-text">Ред Бьюти (<i>Red Beauty</i>)</span> — привлекательный сорт с листьями, в окраске которых сочетаются зелёные и красновато-розовые оттенки.  
+
+![Аглаонема Лаки Ред и Ред Бьюти](/images/komnatnye-rasteniya/aglaonema-lucky-red-and-red-beauty.webp)
+
+<div class="photo-credit">
+Аглаонема Лаки Ред и Ред Бьюти
+</div>
+
+<span class="article-bold-text">Ред Стардаст (<i>Red Stardust</i>)</span> — сорт с яркими пёстрыми листьями, покрытыми многочисленными розовыми и красноватыми пятнышками, которые создают выразительный узор.
+
+<span class="article-bold-text">Зебра Фезерс (<i>Zebra Feathers</i>)</span> отличается узкими удлинёнными листьями с контрастными зелёными и бледно-розовыми полосами.
+
+![Аглаонема Ред Стардаст и Зебра Фезерс](/images/komnatnye-rasteniya/aglaonema-red-stardust-and-zebra-feathers.webp)
+
+<div class="photo-credit">
+Аглаонема Ред Стардаст и Зебра Фезерс
+</div>
+
+<span class="article-bold-text">Сиам Аврора (<i>Siam Aurora</i>)</span> — сорт, зелёные листья которого украшены яркой малиново-красной или розовой каймой и такими же выразительными прожилками. Это один из наиболее узнаваемых краснолистных сортов.
+
+<span class="article-bold-text">Уайт Киви (<i>White Kiwi</i>)</span> — сорт со светлой, кремовой или бледно-зелёной листвой, украшенной тёмно-зелёными прожилками и пятнами. 
+
+![Аглаонема Сиам Аврора и Уайт Киви](/images/komnatnye-rasteniya/aglaonema-siam-aurora-and-white-kiwi.webp) 
+
+<div class="photo-credit">
+Аглаонема Сиам Аврора и Уайт Киви
+</div>
+
+<span class="article-bold-text">Сильверадо (<i>Silverado</i>)</span> — отличается эффектными листьями с зелёной каймой и серебристо-белой серединой. По направлению к центральной жилке светлая окраска становится ещё более выраженной.
+
+<span class="article-bold-text">Ред Валентайн (<i>Red Valentine</i>)</span> — сорт, в окраске листьев которого преобладают розовые и красноватые оттенки, дополненные контрастными светло- или тёмно-зелёными пятнами. Соотношение красного и зелёного цветов может заметно различаться у разных растений.
+
+![Аглаонема Сильверадо и Ред Валентайн](/images/komnatnye-rasteniya/aglaonema-silverado-and-red-valentine.webp) 
+
+<div class="photo-credit">
+Аглаонема Сильверадо и Ред Валентайн
+</div>
+
+<span class="article-bold-text">Сильвер Бэй (<i>Silver Bay</i>)</span> — один из самых известных серебристых сортов. Его широкие овальные листья имеют крупную серебристо-серую область в центре и неровные тёмно-зелёные участки по краям. Растение образует густой куст с вертикально растущими листьями.
+
+![Аглаонема Сильвер Бэй](/images/komnatnye-rasteniya/aglaonema-silver-bay.webp)
+
+<div class="photo-credit">
+Аглаонема Сильвер Бэй
+</div>
+
+<span class="article-bold-text">Старайпс (<i>Stripes</i>)</span> — сорт с выразительным полосатым рисунком. Светлые полосы проходят вдоль жилок листьев, контрастируя с зелёным фоном.
+
+<span class="article-bold-text">Сильвер Мун (<i>Silver Moon</i>)</span> — декоративный сорт с широкими листьями и нежной серебристо-зелёной окраской. Более светлая середина сочетается с тёмно-зелёными пятнами и краями, создавая красивый контраст.
+
+![Аглаонема Страйпс и Сильвер Мун](/images/komnatnye-rasteniya/aglaonema-stripes-and-silver-moon.webp)
+
+<div class="photo-credit">
+Аглаонема Страйпс и Сильвер Мун
+</div>
+
+<span class="article-bold-text">Сьюзи (<i>Suzy</i>)</span> — зелёные листья этого сорта украшены розовыми пятнами и вкраплениями.
 
 ![Аглаонема Сьюзи](/images/komnatnye-rasteniya/aglaonema-suzy.webp)
 
