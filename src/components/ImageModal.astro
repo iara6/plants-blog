@@ -1,6 +1,10 @@
 <div id="myModal" class="modal">
   <span class="close">&times;</span>
-  <img class="modal-content" id="img01">
+  <!-- <img class="modal-content" id="img01"> -->
+  <div class="modal-container">
+    <img class="modal-content" id="img01">
+    <div id="modal-description"></div>
+  </div>
 </div>
 
 <style>
@@ -19,13 +23,35 @@
     justify-content: center;
     align-items: center;
   }
+  .modal-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 90vw;
+    max-height: 95vh;
+  }
   .modal-content {
     max-width: 90vw;
-    max-height: 90vh;
+    max-height: 85vh;
     width: auto;
     height: auto;
+   /*  object-fit: contain; */
     animation-name: zoom;
     animation-duration: 0.4s;
+  }
+  #modal-description {
+   /* 
+    max-width: 100%; */
+    margin-top: 0.5rem;
+    font-size: 1rem;
+    color: var(--secondary-cl-3);
+    text-align: center;
+    opacity: 0.95;
+  }
+  #modal-description :global(a) {
+    color: var(--secondary-cl-3);
+    text-decoration: none;
+    border-bottom: 1px dotted currentColor;
   }
 
   @keyframes zoom {
@@ -54,11 +80,24 @@
   const modal = document.getElementById("myModal");
   const images = document.querySelectorAll(".post-container__md-text img");
   const modalImg = document.getElementById("img01");
+  const modalDescription = document.getElementById("modal-description");
 
   images.forEach((img) => {
     img.addEventListener("click", () => {
       modal.classList.add("open");
       modalImg.src = img.src;
+
+      const paragraph = img.closest("p");
+      const description = paragraph?.nextElementSibling;
+
+      if (description && description.classList.contains("photo-credit")) {
+        modalDescription.innerHTML = description.innerHTML;
+        modalDescription.style.display = "block";
+      } else {
+        modalDescription.innerHTML = "";
+        modalDescription.style.display = "none";
+      }
+
       document.documentElement.style.overflow = "hidden";
     });
   });
