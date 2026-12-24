@@ -166,6 +166,33 @@ https://flickr.com/photos/81918877@N00/8306743891/
 Аглаонема Сьюзи. Фото: <a href="https://flickr.com/photos/81918877@N00/24753129632/">Stefano</a> — <a class="license" href="https://creativecommons.org/licenses/by-nc-sa/2.0/">CC BY-NC-SA 2.0</a>
 </div>
 
+<span class="article-bold-text">Аглаонема Вишес (<i>Wishes</i>)</span> — 
+
+![Аглаонема Вишес](/images/komnatnye-rasteniya/aglaonema-wishes.webp)
+
+<div class="photo-credit">
+Аглаонема Вишес. Фото: <a href="https://flickr.com/photos/scottzona/51456187288/in/photolist-RujVFj-2mp1pLU-8xanrx">Scott Zona</a> — <a class="license" href="https://creativecommons.org/licenses/by-nc/2.0/">CC BY-NC 2.0</a>
+</div>
+
+<span class="article-bold-text">Аглаонема Спарклинг Сара (<i>Sparkling Sarah</i>)</span> — 
+
+![Аглаонема Спарклинг Сара](/images/komnatnye-rasteniya/aglaonema-sparkling-sarah.webp)
+
+<div class="photo-credit">
+Аглаонема Спарклинг Сара. Фото: <a href="https://commons.wikimedia.org/wiki/File:Aglaonema_%27Sparkling_Sarah%27_kz1.jpg">Krzysztof Ziarnek, Kenraiz</a> — <a class="license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>
+</div>
+
+<span class="article-bold-text">Аглаонема Сильвер Квин (<i>Sparkling Sarah</i>)</span> — 
+
+![Аглаонема Сильвер Квин](/images/komnatnye-rasteniya/aglaonema-silver-queen.webp)
+
+<div class="photo-credit">
+Аглаонема Сильвер Квин. Фото: <a href="https://commons.wikimedia.org/wiki/File:Alismatales_-_Aglaonema_commutatum_-_kew_1.jpg">Emőke Dénes</a> — <a class="license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>
+</div>
+
+
+
+
 ## Температура
 
 Аглаонема — теплолюбивое тропическое растение, которому нужна стабильная температура в течение всего года. Лучше всего она растет при температуре от 18 до 27 °C, поэтому обычные домашние условия ей вполне подходят. Не допускайте, чтобы температура опускалась ниже 15 °C: длительное пребывание на холоде может повредить листья и замедлить рост растения.

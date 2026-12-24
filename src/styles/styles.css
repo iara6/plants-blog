@@ -419,6 +419,9 @@ html {
   }
 }
 @media screen and (max-width: 480px) { 
+  .post-container__md-text img {
+    cursor: auto !important;
+  }
   .plant-info-img {
     display: none;
   }
