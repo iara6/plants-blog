@@ -10,7 +10,7 @@ image: {
   src: "/images/komnatnye-rasteniya/aglaonema.webp",
   alt: "Аглаонема",
 }
-description: description
+description: Благодаря красочной листве, необычным узорам и неприхотливости аглаонема станет прекрасным дополнением к любой коллекции растений. Познакомьтесь с популярными сортами и узнайте, что нужно для их успешного выращивания.
 draft: false
 category: {
   name: "Комнатные растения",
@@ -51,10 +51,13 @@ category: {
 
 Аглаонема — популярное тропическое комнатное растение, которое привлекает разнообразием окраски листьев, хорошо приспосабливается к домашним условиям и не требует сложного ухода. В природе она встречается в тропических и субтропических районах Азии и Новой Гвинеи и относится к семейству Ароидные.
 
-В зависимости от сорта ее широкие овальные листья могут быть темно-зелеными, серебристыми, кремовыми, розовыми или красноватыми. Нередко их украшают контрастные пятна, полосы и мраморные узоры. Растение обычно образует компактный куст с вертикальными стеблями, растет медленно или умеренно.
+<div class="article-tip">
+В природе аглаонема получает мало прямого солнечного света, поскольку находится под густым пологом деревьев. Поэтому она хорошо переносит затенение и может расти при освещении, которого многим другим тропическим растениям недостаточно.
+</div>
 
-Аглаонема ценится не только за эффектную листву, но и за способность приспосабливаться к разным условиям. Она лучше многих других тропических растений переносит недостаток света, хотя яркое рассеянное освещение помогает сохранить насыщенную окраску листьев и поддерживает здоровый рост. 
+В зависимости от сорта, ее широкие овальные листья могут быть темно-зелеными, серебристыми, кремовыми, розовыми или красноватыми. Нередко их украшают контрастные пятна, полосы и мраморные узоры. Растение обычно образует компактный куст с вертикальными стеблями, растет медленно или умеренно.
 
+<!-- Аглаонема ценится не только за эффектную листву, но и за способность приспосабливаться к разным условиям. Она лучше многих других тропических растений переносит недостаток света, хотя яркое рассеянное освещение помогает сохранить насыщенную окраску листьев и поддерживает здоровый рост.  -->
 
 ## Популярные сорта
 
@@ -66,7 +69,7 @@ category: {
 https://flickr.com/search/?user_id=12017190%40N06&view_all=1&text=Aglaonema more cultivars-->
 <!-- https://flickr.com/photos/157043772@N07/50683210488/in/photolist-2kdGGGG -->
 
-<span class="article-bold-text">Леди Валентайн (<i>Lady Valentine</i>)</span> - яркий сорт с розовыми листьями, украшенными зелеными пятнами и узорами.
+<span class="article-bold-text">Леди Валентайн (<i>Lady Valentine</i>)</span> — яркий сорт с розовыми листьями, украшенными зелеными пятнами и узорами.
 
 ![Аглаонема Леди Валентайн](/images/komnatnye-rasteniya/aglaonema-lady-valentine.webp)
 
@@ -170,7 +173,7 @@ https://flickr.com/search/?user_id=12017190%40N06&view_all=1&text=Aglaonema more
 Аглаонема Сьюзи. Фото: <a href="https://flickr.com/photos/81918877@N00/24753129632/">Stefano</a> — <a class="license" href="https://creativecommons.org/licenses/by-nc-sa/2.0/">CC BY-NC-SA 2.0</a>
 </div>
 
-<span class="article-bold-text">Аглаонема Вишес (<i>Wishes</i>)</span> — 
+<span class="article-bold-text">Аглаонема Вишес (<i>Wishes</i>)</span> — яркий сорт с зелеными листьями, украшенными розовыми и красноватыми пятнами и вкраплениями.
 
 ![Аглаонема Вишес](/images/komnatnye-rasteniya/aglaonema-wishes.webp)
 
@@ -178,7 +181,7 @@ https://flickr.com/search/?user_id=12017190%40N06&view_all=1&text=Aglaonema more
 Аглаонема Вишес. Фото: <a href="https://flickr.com/photos/scottzona/51456187288/in/photolist-RujVFj-2mp1pLU-8xanrx">Scott Zona</a> — <a class="license" href="https://creativecommons.org/licenses/by-nc/2.0/">CC BY-NC 2.0</a>
 </div>
 
-<span class="article-bold-text">Аглаонема Спарклинг Сара (<i>Sparkling Sarah</i>)</span> — 
+<span class="article-bold-text">Аглаонема Спарклинг Сара (<i>Sparkling Sarah</i>)</span> отличается ярко-розовыми стеблями и зелеными листьями с нежными розовыми пятнышками.
 
 ![Аглаонема Спарклинг Сара](/images/komnatnye-rasteniya/aglaonema-sparkling-sarah.webp)
 
@@ -186,7 +189,7 @@ https://flickr.com/search/?user_id=12017190%40N06&view_all=1&text=Aglaonema more
 Аглаонема Спарклинг Сара. Фото: <a href="https://commons.wikimedia.org/wiki/File:Aglaonema_%27Sparkling_Sarah%27_kz1.jpg">Krzysztof Ziarnek, Kenraiz</a> — <a class="license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>
 </div>
 
-<span class="article-bold-text">Аглаонема Сильвер Квин (<i>Silver Queen</i>)</span> — 
+<span class="article-bold-text">Аглаонема Сильвер Квин (<i>Silver Queen</i>)</span> — один из самых известных сортов аглаонемы. Его удлиненные серебристо-зеленые листья украшены темно-зелеными полосами вдоль жилок. 
 
 ![Аглаонема Сильвер Квин](/images/komnatnye-rasteniya/aglaonema-silver-queen.webp)
 
@@ -194,7 +197,7 @@ https://flickr.com/search/?user_id=12017190%40N06&view_all=1&text=Aglaonema more
 Аглаонема Сильвер Квин. Фото: <a href="https://commons.wikimedia.org/wiki/File:Alismatales_-_Aglaonema_commutatum_-_kew_1.jpg">Emőke Dénes</a> — <a class="license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>
 </div>
 
-<span class="article-bold-text">Аглаонема Уайт Джой (<i>White Joy</i>)</span> — 
+<span class="article-bold-text">Аглаонема Уайт Джой (<i>White Joy</i>)</span> — светлолистный сорт с кремово-белыми или бледно-зелеными листьями, украшенными контрастными зелеными узорами.
 
 ![Аглаонема Уайт Джой](/images/komnatnye-rasteniya/aglaonema-white-joy.webp)
 
@@ -202,8 +205,9 @@ https://flickr.com/search/?user_id=12017190%40N06&view_all=1&text=Aglaonema more
 Аглаонема Уайт Джой. Фото: <a href="https://flickr.com/photos/scottzona/52945016346/">Scott Zona</a> — <a class="license" href="https://creativecommons.org/licenses/by-nc/2.0/">CC BY-NC 2.0</a>
 </div>
 
-<span class="article-bold-text">Аглаонема Мария (<i>Maria</i>)</span> — 
-<span class="article-bold-text">Аглаонема Грин Папайя (<i>Green Papaya</i>)</span> — 
+<span class="article-bold-text">Аглаонема Мария (<i>Maria</i>)</span> — сорт с темно-зелеными листьями со светло-зелеными и серовато-серебристыми пятнами.
+
+<span class="article-bold-text">Аглаонема Грин Папайя (<i>Green Papaya</i>)</span> — сорт с зелеными листьями, украшенными желтовато-зелеными, а иногда и розовыми акцентами. Особенно заметны эти цветовые акценты вокруг стеблей и вдоль листовых жилок. 
 
 ![Аглаонема Мария и Грин Папайя](/images/komnatnye-rasteniya/aglaonema-maria-and-green-papaya.webp)
 
@@ -211,7 +215,7 @@ https://flickr.com/search/?user_id=12017190%40N06&view_all=1&text=Aglaonema more
 Аглаонема Мария и Грин Папайя
 </div>
 
-<span class="article-bold-text">Аглаонема Уайт Лайтнинг (<i>White Lightning</i>)</span> — 
+<span class="article-bold-text">Аглаонема Уайт Лайтнинг (<i>White Lightning</i>)</span> — отличается широкими листьями светло-зеленого или серебристо-белого оттенка с контрастными темно-зелеными краями и хорошо заметными жилками. 
 
 ![Аглаонема Уайт Лайтнинг](/images/komnatnye-rasteniya/aglaonema-white-lightning.webp)
 
