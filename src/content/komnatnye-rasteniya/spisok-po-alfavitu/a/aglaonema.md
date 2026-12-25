@@ -60,7 +60,11 @@ category: {
 
 Аглаонемы отличаются большим разнообразием сортов с необычной окраской и рисунком листьев. Одни привлекают яркими красными и розовыми оттенками, другие — серебристыми узорами, кремовыми пятнами или контрастными зелеными полосами.
 
-https://flickr.com/photos/81918877@N00/8306743891/
+<!-- https://flickr.com/photos/81918877@N00/8306743891/ -->
+
+<!-- 
+https://flickr.com/search/?user_id=12017190%40N06&view_all=1&text=Aglaonema more cultivars-->
+<!-- https://flickr.com/photos/157043772@N07/50683210488/in/photolist-2kdGGGG -->
 
 <span class="article-bold-text">Леди Валентайн (<i>Lady Valentine</i>)</span> - яркий сорт с розовыми листьями, украшенными зелеными пятнами и узорами.
 
@@ -182,7 +186,7 @@ https://flickr.com/photos/81918877@N00/8306743891/
 Аглаонема Спарклинг Сара. Фото: <a href="https://commons.wikimedia.org/wiki/File:Aglaonema_%27Sparkling_Sarah%27_kz1.jpg">Krzysztof Ziarnek, Kenraiz</a> — <a class="license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>
 </div>
 
-<span class="article-bold-text">Аглаонема Сильвер Квин (<i>Sparkling Sarah</i>)</span> — 
+<span class="article-bold-text">Аглаонема Сильвер Квин (<i>Silver Queen</i>)</span> — 
 
 ![Аглаонема Сильвер Квин](/images/komnatnye-rasteniya/aglaonema-silver-queen.webp)
 
@@ -190,8 +194,30 @@ https://flickr.com/photos/81918877@N00/8306743891/
 Аглаонема Сильвер Квин. Фото: <a href="https://commons.wikimedia.org/wiki/File:Alismatales_-_Aglaonema_commutatum_-_kew_1.jpg">Emőke Dénes</a> — <a class="license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>
 </div>
 
+<span class="article-bold-text">Аглаонема Уайт Джой (<i>White Joy</i>)</span> — 
 
+![Аглаонема Уайт Джой](/images/komnatnye-rasteniya/aglaonema-white-joy.webp)
 
+<div class="photo-credit">
+Аглаонема Уайт Джой. Фото: <a href="https://flickr.com/photos/scottzona/52945016346/">Scott Zona</a> — <a class="license" href="https://creativecommons.org/licenses/by-nc/2.0/">CC BY-NC 2.0</a>
+</div>
+
+<span class="article-bold-text">Аглаонема Мария (<i>Maria</i>)</span> — 
+<span class="article-bold-text">Аглаонема Грин Папайя (<i>Green Papaya</i>)</span> — 
+
+![Аглаонема Мария и Грин Папайя](/images/komnatnye-rasteniya/aglaonema-maria-and-green-papaya.webp)
+
+<div class="photo-credit">
+Аглаонема Мария и Грин Папайя
+</div>
+
+<span class="article-bold-text">Аглаонема Уайт Лайтнинг (<i>White Lightning</i>)</span> — 
+
+![Аглаонема Уайт Лайтнинг](/images/komnatnye-rasteniya/aglaonema-white-lightning.webp)
+
+<div class="photo-credit">
+Аглаонема Уайт Лайтнинг. Фото: <a href="https://flickr.com/photos/scottzona/7204564478/">Scott Zona</a> — <a class="license" href="https://creativecommons.org/licenses/by-nc/2.0/">CC BY-NC 2.0</a>
+</div>
 
 ## Температура
 
