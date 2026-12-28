@@ -127,6 +127,14 @@ https://flickr.com/search/?user_id=12017190%40N06&view_all=1&text=Aglaonema more
 Аглаонема Ред Стардаст и Зебра Фезерс
 </div>
 
+<span class="article-bold-text">Сьюзи (<i>Suzy</i>)</span> — зеленые листья этого сорта украшены розовыми пятнами и вкраплениями.
+
+![Аглаонема Сьюзи](/images/komnatnye-rasteniya/aglaonema-suzy.webp)
+
+<div class="photo-credit">
+Аглаонема Сьюзи. Фото: <a href="https://flickr.com/photos/81918877@N00/24753129632/">Stefano</a> — <a class="license" href="https://creativecommons.org/licenses/by-nc-sa/2.0/">CC BY-NC-SA 2.0</a>
+</div>
+
 <span class="article-bold-text">Сиам Аврора (<i>Siam Aurora</i>)</span> — сорт, зеленые листья которого украшены яркой малиново-красной или розовой каймой и такими же выразительными прожилками. Это один из наиболее узнаваемых краснолистных сортов.
 
 <span class="article-bold-text">Уайт Киви (<i>White Kiwi</i>)</span> — сорт со светлой, кремовой или бледно-зеленой листвой, украшенной темно-зелеными прожилками и пятнами. 
@@ -165,28 +173,12 @@ https://flickr.com/search/?user_id=12017190%40N06&view_all=1&text=Aglaonema more
 Аглаонема Страйпс и Сильвер Мун
 </div>
 
-<span class="article-bold-text">Сьюзи (<i>Suzy</i>)</span> — зеленые листья этого сорта украшены розовыми пятнами и вкраплениями.
-
-![Аглаонема Сьюзи](/images/komnatnye-rasteniya/aglaonema-suzy.webp)
-
-<div class="photo-credit">
-Аглаонема Сьюзи. Фото: <a href="https://flickr.com/photos/81918877@N00/24753129632/">Stefano</a> — <a class="license" href="https://creativecommons.org/licenses/by-nc-sa/2.0/">CC BY-NC-SA 2.0</a>
-</div>
-
 <span class="article-bold-text">Аглаонема Вишес (<i>Wishes</i>)</span> — яркий сорт с зелеными листьями, украшенными розовыми и красноватыми пятнами и вкраплениями.
 
 ![Аглаонема Вишес](/images/komnatnye-rasteniya/aglaonema-wishes.webp)
 
 <div class="photo-credit">
 Аглаонема Вишес. Фото: <a href="https://flickr.com/photos/scottzona/51456187288/in/photolist-RujVFj-2mp1pLU-8xanrx">Scott Zona</a> — <a class="license" href="https://creativecommons.org/licenses/by-nc/2.0/">CC BY-NC 2.0</a>
-</div>
-
-<span class="article-bold-text">Аглаонема Спарклинг Сара (<i>Sparkling Sarah</i>)</span> отличается ярко-розовыми стеблями и зелеными листьями с нежными розовыми пятнышками.
-
-![Аглаонема Спарклинг Сара](/images/komnatnye-rasteniya/aglaonema-sparkling-sarah.webp)
-
-<div class="photo-credit">
-Аглаонема Спарклинг Сара. Фото: <a href="https://commons.wikimedia.org/wiki/File:Aglaonema_%27Sparkling_Sarah%27_kz1.jpg">Krzysztof Ziarnek, Kenraiz</a> — <a class="license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>
 </div>
 
 <span class="article-bold-text">Аглаонема Сильвер Квин (<i>Silver Queen</i>)</span> — один из самых известных сортов аглаонемы. Его удлиненные серебристо-зеленые листья украшены темно-зелеными полосами вдоль жилок. 
@@ -213,6 +205,14 @@ https://flickr.com/search/?user_id=12017190%40N06&view_all=1&text=Aglaonema more
 
 <div class="photo-credit">
 Аглаонема Мария и Грин Папайя
+</div>
+
+<span class="article-bold-text">Аглаонема Спарклинг Сара (<i>Sparkling Sarah</i>)</span> отличается ярко-розовыми стеблями и зелеными листьями с нежными розовыми пятнышками.
+
+![Аглаонема Спарклинг Сара](/images/komnatnye-rasteniya/aglaonema-sparkling-sarah.webp)
+
+<div class="photo-credit">
+Аглаонема Спарклинг Сара. Фото: <a href="https://commons.wikimedia.org/wiki/File:Aglaonema_%27Sparkling_Sarah%27_kz1.jpg">Krzysztof Ziarnek, Kenraiz</a> — <a class="license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>
 </div>
 
 <span class="article-bold-text">Аглаонема Уайт Лайтнинг (<i>White Lightning</i>)</span> — отличается широкими листьями светло-зеленого или серебристо-белого оттенка с контрастными темно-зелеными краями и хорошо заметными жилками. 
