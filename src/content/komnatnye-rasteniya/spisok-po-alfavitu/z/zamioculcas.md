@@ -20,14 +20,14 @@ category: {
 
 <div class="plant-info-img">
 
-![Уход за замиокулькасом](/images/komnatnye-rasteniya/aglaonema-info.webp)
+![Уход за замиокулькасом](/images/komnatnye-rasteniya/zamioculcas-info.webp)
 
 </div>
 
 <div class="plant-info-img-mobile">
 
-![Замиокулькас](/images/komnatnye-rasteniya/aglaonema-info1.webp)
-![Уход за замиокулькасом](/images/komnatnye-rasteniya/aglaonema-info2.webp)
+![Замиокулькас](/images/komnatnye-rasteniya/zamioculcas-info1.webp)
+![Уход за замиокулькасом](/images/komnatnye-rasteniya/zamioculcas-info2.webp)
 
 </div>
 
@@ -53,6 +53,18 @@ category: {
 ![Листья замиокулькаса](/images/komnatnye-rasteniya/zamioculcas-leaves.webp)
 
 ## Популярные сорта
+
+![Замиокулькас Довон](/images/komnatnye-rasteniya/zamioculcas-dowon.webp)
+
+<div class="photo-credit">
+Замиокулькас Довон. Фото: <a href="https://commons.wikimedia.org/wiki/File:Zamioculcas_zamiifolia_%27Dowon%27_vel_Raven_kz02.jpg">Krzysztof Ziarnek, Kenraiz</a> — <a class="license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>
+</div>
+
+![Замиокулькас Хамелеон и Лаки](/images/komnatnye-rasteniya/zamioculcas-dowon.webp)
+
+<div class="photo-credit">
+Замиокулькас Довон. Фото: <a href="https://commons.wikimedia.org/wiki/File:Zamioculcas_zamiifolia_%27Dowon%27_vel_Raven_kz02.jpg">Krzysztof Ziarnek, Kenraiz</a> — <a class="license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>
+</div>
 
 ## Температура
 
